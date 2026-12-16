@@ -2,7 +2,7 @@
 
 Safety checks and honest on-chain reads for AI agents on [Base](https://base.org). Every answer comes from real chain data and names its source; when data is missing the answer says "unknown" instead of guessing. Read [PRINCIPLES.md](PRINCIPLES.md) first.
 
-- **Live:** https://base-pulse-1021990235790.us-central1.run.app (once deployed)
+- **Live:** https://base.pulsegateway.dev (Pulse Gateway for Base, since Dec 15; this repo's own Google Cloud service was retired Nov 27)
 - **MCP:** `POST /mcp` (Streamable HTTP) or `/mcp/sse`
 - **HTTP:** `POST /api/tools/<name>` with a JSON body
 - **Docs for every input and output:** `GET /api/tools` and `GET /api/tools/<name>`
